@@ -1,0 +1,20 @@
+
+BÖLÜM 4 – TASARIM ÇÖZÜMÜ, SİSTEM MİMARİSİ VE ALGORİTMALAR
+
+Sistem, uçtan uca bir NLP işlem hattı (pipeline) şeklinde tasarlanmıştır.
+
+Pipeline Akışı:
+1. Kullanıcıdan metin girdisinin alınması
+2. Ön işleme (tokenization, normalization, stop-word temizleme)
+3. Metnin embedding vektörlerine dönüştürülmesi
+4. Vektör veritabanında benzer içeriklerin aranması (Retrieval)
+5. Büyük dil modeline bağlam zenginleştirilmiş prompt gönderilmesi
+6. Model çıktısının üretilmesi ve kullanıcıya sunulması
+
+Kullanılan Algoritmalar:
+- Transformer mimarisi ve Self-Attention mekanizması
+- Cosine Similarity ile vektör benzerliği hesabı
+- RAG (Retrieval-Augmented Generation)
+- Fine-tuning (LoRA / Prompt Engineering yaklaşımları)
+
+Mimari yapı, mikroservis yaklaşımıyla API ve model servisleri olarak ayrıştırılmıştır.

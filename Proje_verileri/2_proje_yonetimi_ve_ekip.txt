@@ -1,0 +1,19 @@
+
+BÖLÜM 2 – PROJE YÖNETİMİ VE EKİP ORGANİZASYONU
+
+Proje, yazılım ağırlıklı bir araştırma ve geliştirme çalışması olarak planlanmıştır.
+Ekip organizasyonu, çevik (Agile) yazılım geliştirme prensipleri doğrultusunda
+görev bazlı iş paketlerine ayrılmıştır.
+
+İş Paketleri:
+- Veri Toplama: Açık kaynak Türkçe veri setlerinin toplanması ve lisans kontrolü
+- Veri Temizleme ve Etiketleme: Gürültülü verilerin ayıklanması ve manuel/yarı otomatik etiketleme
+- Model Eğitimi: Önceden eğitilmiş Transformer modellerinin fine-tuning süreci
+- Sistem Entegrasyonu: RAG mimarisi ve API servislerinin kurulması
+- Arayüz Geliştirme: Kullanıcı dostu chatbot ve analiz ekranlarının tasarımı
+- Test ve Değerlendirme: Performans metriklerinin ölçülmesi
+
+Risk Yönetimi:
+- Veri setinin yetersiz kalması riski: Alternatif açık veri kaynakları planlanmıştır
+- Model aşırı öğrenme (overfitting) riski: Düzenlileştirme ve erken durdurma teknikleri uygulanmıştır
+- Hesaplama kaynağı riski: Bulut GPU alternatifleri değerlendirilmiştir

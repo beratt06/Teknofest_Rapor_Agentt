@@ -1,0 +1,44 @@
+# Web Framework
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.5.0
+
+# LangChain Ecosystem
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.20
+langchain-ollama>=0.0.1
+langchain-chroma>=0.1.0
+langchain-huggingface>=0.0.1
+langchain-text-splitters>=0.0.1
+
+# Vector Database
+chromadb>=0.4.22
+
+# Embeddings
+sentence-transformers>=2.2.2
+
+# PDF Processing
+pypdf>=3.17.0
+
+# Google APIs
+google-api-python-client>=2.111.0
+google-auth>=2.25.0
+google-auth-oauthlib>=1.2.0
+
+# Temel paketler
+numpy
+pandas
+
+# Metin işleme ve arama
+scikit-learn
+nltk
+
+# Dosya ve doküman yönetimi
+python-docx
+
+# Gelişmiş arama ve RAG
+faiss-cpu
+
+# Diğer yardımcılar
+requests

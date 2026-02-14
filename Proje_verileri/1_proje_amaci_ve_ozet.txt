@@ -1,0 +1,20 @@
+
+BÖLÜM 1 – YÖNETİCİ ÖZETİ VE PROJE AMACI
+
+Bu proje, Türkçe doğal dil işleme (NLP) alanında artan dijital içerik hacmiyle birlikte ortaya çıkan
+zararlı, aldatıcı ve manipülatif metinlerin otomatik olarak tespit edilmesini amaçlamaktadır.
+Özellikle sosyal medya paylaşımları, e-postalar, forum içerikleri ve açık kaynak metinlerde
+dolandırıcılık, kimlik avı (phishing), tehdit ve dezenformasyon içeren ifadelerin tespiti proje
+kapsamında ele alınmıştır.
+
+Çözüm yaklaşımı olarak Transformer tabanlı büyük dil modelleri (BERT türevleri) kullanılmıştır.
+Model, Türkçe veri setleri üzerinde fine-tuning yöntemiyle yeniden eğitilmiş; bağlama duyarlı
+anlam çıkarımı yapabilmesi hedeflenmiştir. Ayrıca bilgiye dayalı cevap üretimi için
+Retrieval-Augmented Generation (RAG) mimarisi entegre edilmiştir.
+
+Projenin nihai çıktısı; kullanıcıdan alınan metinleri analiz eden, risk skorları üreten ve
+açıklanabilir sonuçlar sunan modüler bir NLP sistemidir. Bu yönüyle proje, hem akademik
+çalışmalara hem de gerçek dünya siber güvenlik uygulamalarına doğrudan katkı sağlamaktadır.
+
+Projeye katkı sağlayanlar , Takım kaptanı : berra akman 
+NLP alanında çalışan kişiler beraat çam , oğuz hekimoğlu , ömer , sudem 

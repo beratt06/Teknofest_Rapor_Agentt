@@ -1,0 +1,10 @@
+*.env
+__pycache__/
+.vscode/
+.venv/
+env/
+venv.bak/
+venv/
+.DS_Store
+chroma_db/
+service_account.json

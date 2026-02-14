@@ -1,0 +1,20 @@
+
+BÖLÜM 3 – PROJE GEREKSİNİMLERİ
+
+Donanımsal Gereksinimler:
+- GPU: NVIDIA CUDA destekli ekran kartı (en az 8–16 GB VRAM)
+- RAM: Minimum 16 GB (tercihen 32 GB)
+- Depolama: Büyük veri setleri için SSD tabanlı depolama
+
+Yazılımsal Gereksinimler:
+- İşletim Sistemi: Ubuntu 22.04
+- Programlama Dili: Python 3.10+
+- Kütüphaneler: PyTorch, HuggingFace Transformers, Scikit-learn, NumPy, Pandas
+- NLP Araçları: spaCy, NLTK
+- Vektör Veritabanı: ChromaDB / FAISS
+- API ve Servisler: FastAPI, LangChain
+
+Veri Gereksinimleri:
+- Türkçe sosyal medya ve e-posta metinleri
+- Açık kaynak ve lisansı uygun veri setleri
+- Etiketli ve dengeli sınıf dağılımına sahip örnekler

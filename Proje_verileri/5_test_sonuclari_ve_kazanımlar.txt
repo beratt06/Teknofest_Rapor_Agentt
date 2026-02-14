@@ -1,0 +1,22 @@
+
+BÖLÜM 5 – TEST SONUÇLARI, PERFORMANS VE KAZANIMLAR
+
+Model Performansı:
+- Doğruluk (Accuracy): %85+
+- F1-Score: Dengeli sınıflar için yüksek başarı
+- ROUGE ve BLEU skorları: Metin üretim kalitesini doğrulamaktadır
+
+Sistem Performansı:
+- Ortalama cevap süresi: < 2 saniye
+- Gerçek zamanlı analiz kabiliyeti
+
+Kısıtlar:
+- Çok uzun metinlerde bağlam sınırı
+- Veri setine bağlı dil önyargıları
+
+Gelecek Çalışmalar:
+- Daha büyük Türkçe LLM entegrasyonu
+- Çok dilli destek
+- Aktif öğrenme ile sürekli model güncelleme
+
+Bu proje ile NLP, siber güvenlik ve yapay zekâ alanlarında güçlü bir temel kazanılmıştır.
